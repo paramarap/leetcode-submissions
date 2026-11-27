@@ -1,3 +1,3 @@
 # leetcode-submission
 
-Find my Leetcode problems and submissions here.
+My LeetCode.com problem submissions.
